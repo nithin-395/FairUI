@@ -34,6 +34,7 @@ FairUI-frontend/
     │   └── dummyData.js    # Dummy data for prototyping
     └── hooks/              # Custom React hooks (to be added)
 ```
+<img width="1918" height="922" alt="Screenshot 2026-04-20 091613" src="https://github.com/user-attachments/assets/15ab348f-5389-42aa-be2e-6de5aab6531b" />
 
 ## Getting Started
 
